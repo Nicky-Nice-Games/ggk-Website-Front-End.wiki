@@ -7,6 +7,7 @@ Below are websites we pulled inspiration from when designing the website:
 * [Patch Notes](https://www.leagueoflegends.com/en-us/news/tags/patch-notes/)
 ## Mariokart 8 Website
 <img width="512" height="254" alt="image" src="https://github.com/user-attachments/assets/3b36914b-7d37-4e95-bcb1-b6a23692b21b" />
+
 * Really cool automatic carousel displaying the concepts of different tracks on the first page. Helps the user get the sense of different tracks and
 the general vibe of the game.  
 * Has a button at the top to reduce animations.  This is a very nice feature to have for this particular website as there are a lot of animations that could potentially overwhelm the user.
