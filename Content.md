@@ -7,6 +7,7 @@ This page focuses on answering questions such as:
 * What is the narrative of the game?  Why are these characters racing against each other?
 * What makes this game awesome and cool?  Why should people play it?
 * What are the top scores?
+
 The page coveys this information through a combination of text and images like any good website.
 
 # About Us
