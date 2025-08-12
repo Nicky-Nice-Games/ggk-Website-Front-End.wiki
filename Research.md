@@ -8,9 +8,10 @@ Below are websites we pulled inspiration from when designing the website:
 
 
 ## Mariokart 8 Website
+Notes:
+
 <img width="512" height="254" alt="image" src="https://github.com/user-attachments/assets/3b36914b-7d37-4e95-bcb1-b6a23692b21b" />
 
-Notes:
 * Really cool automatic carousel displaying the concepts of different tracks on the first page. Helps the user get the sense of different tracks and
 the general vibe of the game.  
 * Has a button at the top to reduce animations.  This is a very nice feature to have for this particular website as there are a lot of animations that could potentially overwhelm the user.
@@ -19,9 +20,10 @@ the general vibe of the game.
 
 
 ## Super Mario Website
+Notes:
+
 <img width="512" height="254" alt="image" src="https://github.com/user-attachments/assets/9c2e3acf-acd1-46c4-9194-ff45b064d312" />
 
-Notes:
 * Has a carousel for characters.  If you click on one of the characters there is a pop out with more information about the character.  Information about the characters provides a brief introduction to them.  Each pop out is also personalized to the character and uses their primary color and symbol.
 
 
