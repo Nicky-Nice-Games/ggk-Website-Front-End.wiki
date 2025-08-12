@@ -26,7 +26,14 @@ Notes:
 
 
 ## League of Legends Patch Notes
+Notes:
+
 <img width="512" height="254" alt="image" src="https://github.com/user-attachments/assets/8699e41e-0ed2-419c-9dc4-f05a1157e4f7" />
 
-Notes:
-* Patch notes are organized in a grid pattern, with each Patch note including a piece of art from the game, the date it was released, and a short sentence telling players to check out the update.
+* Patch notes are organized in a grid pattern, with each Patch note including a piece of art from the game connecting to the update, the date it was released, and a short sentence telling players to check out the update.
+
+<img width="254" height="512" alt="image" src="https://github.com/user-attachments/assets/78db51ea-1658-400a-a551-124ce1322834" />
+
+* When you click on a patch note, it opens up into a new page that contains more information of what the update includes.  The image, date, and text from the card on the previous page are also included at the top of the full page version.
+* The text in the patch notes is also geared towards it's target audience of League of Legends players.  It's informal, fun, and aiming to hype players for the updates and fixes, while still being informative.
+
