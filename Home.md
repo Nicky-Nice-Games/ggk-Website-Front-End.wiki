@@ -1,4 +1,5 @@
 # About
+The Gizmo Go-Kartz website was created to communicate information about the game on an easily accessible platform (the internet) as well as provide a way to allow players to check high scores and see their achievements.
 
 # Website Goals
 * The website must fulfill its primary purpose which is to provide users with information about the game and to encourage engagement with the game.
