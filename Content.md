@@ -16,10 +16,15 @@ The page coveys this information through a combination of text and images like a
 # About Us
 # Process
 # Content Pages
+The pages that describe this game's content and IP are split depending on the type of content. 
 ## Mascot
+The first content sub-page is about Gizmo, the game's mascot who is responsible for the events that occur within it. 
 ## Characters
+This sub-page is where people will land if they click the Content dropdown menu. It displays all of the game's playable characters, and the user can click character's render to learn more info about their occupation, likes, dislikes, and other aspects of their personality.
 ## Items
+This sub-page is where users can view the game's items and their effects in races. The items are grouped into different categories, including offensive pucks, shields, boosts, and traps. Since each of the items have 4 upgrade tiers, the tiers are displayed as tabs within the items' expandable cards.
 ## Tracks
+This sub-page allows users to view information about the game's tracks, and the context behind them.
 # Leaderboard
 The Leaderboard page allows users to view a table displaying the highest placing racers for each of the game's tracks. Up to 10 entries are shown at a time, and the user is able to switch pages for tables with more than 10 entries, as well as sort the data by score rather than the default value of the fastest race time.
 # News and Updates
