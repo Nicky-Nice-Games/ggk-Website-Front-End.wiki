@@ -1,1 +1,17 @@
-Welcome to the ggk-Website-Front-End wiki!
+# About
+
+# Website Goals
+* The website must fulfill its primary purpose which is to provide users with information about the game and to encourage engagement with the game.
+* The website should also fulfill its secondary purpose which is to advertise the game and IGME as a whole.
+* As the website represents the game, it must reflect the game’s soul (themes, aesthetics, and mood).
+* The website must be visually appealing and attractive.
+* The website must be structured in a clean, organized, easy to navigate manner.
+* The website must be accessible.
+  * The website should utilize responsive design. The website should preserve all of the above qualities regardless of the user’s screen size.
+
+# Tools Used
+**React**:
+**Tailwind CSS**:
+**Components Libraries**:
+* Shadcn
+* Aceternity 
