@@ -18,7 +18,7 @@ The page coveys this information through a combination of text and images like a
 ## Items
 ## Tracks
 # Leaderboard
-The Leaderboard page allows users to view a table displaying the highest placing racers for each of the game's tracks. Up to 10 entries are shown at a time, and the user is able to switch pages for tables with more than 10 entries, as well as sort the data by score rather than the default value of fastest race time.
+The Leaderboard page allows users to view a table displaying the highest placing racers for each of the game's tracks. Up to 10 entries are shown at a time, and the user is able to switch pages for tables with more than 10 entries, as well as sort the data by score rather than the default value of the fastest race time.
 # News and Updates
 This page provides users with insight on what went into developing the game as well as any personal experiences while working that the developers may have wanted to share. It also serves as a hub for receiving news on any updates the game will receive post launch.
 
