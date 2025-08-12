@@ -5,11 +5,21 @@ Below are websites we pulled inspiration from when designing the website:
 * [Mario Kart Tour](https://mariokarttour.com/en-US)
 * [ELDEN RING](https://eldenring.bn-ent.net/en/) 
 * [Patch Notes](https://www.leagueoflegends.com/en-us/news/tags/patch-notes/)
+
 ## Mariokart 8 Website
 <img width="512" height="254" alt="image" src="https://github.com/user-attachments/assets/3b36914b-7d37-4e95-bcb1-b6a23692b21b" />
-
+Notes:
 * Really cool automatic carousel displaying the concepts of different tracks on the first page. Helps the user get the sense of different tracks and
 the general vibe of the game.  
 * Has a button at the top to reduce animations.  This is a very nice feature to have for this particular website as there are a lot of animations that could potentially overwhelm the user.
 * The website keeps all of its content on one page.  Content includes tracks, characters, and features that separate this game from previous Mario Kart games.
 * The website uses aesthetic theming very similar to the actual game.  For example the character section is organized in a similar manner to the character select in game.
+
+## Super Mario Website
+<img width="1893" height="994" alt="image" src="https://github.com/user-attachments/assets/9c2e3acf-acd1-46c4-9194-ff45b064d312" />
+Notes:
+* Has a carousel for characters.  If you click on one of the characters there is a pop out with more information about the character.  Information about the characters provides a brief introduction to them.  Each pop out is also personalized to the character and uses their primary color and symbol.
+
+## League of Legends Patch Notes
+<img width="1913" height="996" alt="image" src="https://github.com/user-attachments/assets/8699e41e-0ed2-419c-9dc4-f05a1157e4f7" />
+* Patch notes are organized in a grid pattern, with each Patch note including a piece of art from the game, the date it was released, and a short sentence telling players to check out the update.
