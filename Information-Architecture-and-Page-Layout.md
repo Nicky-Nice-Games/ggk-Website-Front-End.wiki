@@ -9,5 +9,7 @@
 ## Tracks
 # Leaderboard 
 # News and Updates
-# Player Information
+# Player Info
+## Stats
+## Achievements
 # Login
