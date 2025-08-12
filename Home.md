@@ -11,7 +11,9 @@
 
 # Tools Used
 **React**:
+
 **Tailwind CSS**:
+
 **Components Libraries**:
 * Shadcn
 * Aceternity 
