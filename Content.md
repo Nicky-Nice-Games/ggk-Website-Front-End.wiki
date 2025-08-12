@@ -30,7 +30,7 @@ The Leaderboard page allows users to view a table displaying the highest placing
 # News and Updates
 This page provides users with insight on what went into developing the game as well as any personal experiences while working that the developers may have wanted to share. It also serves as a hub for receiving news on any updates the game will receive post launch.
 
-# Player Info
-## Stats
-## Achievements 
+# Player Stats Info
+The player stats page lets users see their racing progress in Gizmo Go-Kartz. It has two subpages: Stats and Achievements. The Stats page shows player information such as the most used character, most played track, wins, podium finishes, races, item usage, and fastest race times. It also lists the player’s recent races so they can track their recent performances. The Achievements page displays medals that are earned by reaching certain milestones, such as winning a specific number of races or placing in the top 3 a set number of times. Locked medals are shown with a lock icon and become unlocked when a certain threshold is met. Both pages use the game’s custom color scheme and aesthetics to match the overall racing theme.
+
 # Contact Us
