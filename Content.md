@@ -1,3 +1,6 @@
+# Login
+
+
 # Home
 This page is the first page that the user will most likely interact with on the website, and so first impressions are important!  This page “hooks” the user and keep them interested in continuing interacting with our site.  This page provides an introduction to the game and to the rest of the site, while also keeping it brief and not overloading them with information.
 This page focuses on answering questions such as:
