@@ -5,6 +5,7 @@
 # Content
 ## Mascot
 ## Characters
+The Characters page has a carousel that contains an image of each of the 6 playable characters in the game. Clicking on one of the characters will open a dialog box that gives a brief description on the character. 
 ## Items
 ## Tracks
 # Leaderboard 
