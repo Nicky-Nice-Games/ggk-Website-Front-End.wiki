@@ -14,6 +14,8 @@ This page focuses on answering questions such as:
 The page coveys this information through a combination of text and images like any good website.
 
 # About Us
+The Gizmo Go-Kartz "About Us" page lets visitors meet the different teams working on the project. The top of the page features a bold “Meet the Team!” banner emphasizing the game’s playful theme. Below it, lays a row of tabs that lets users switch between teams, such as Production, Level Design, QA, and more. Each tab shows cards for team members with their picture, name, position, and email address. The page uses a bright orange gradient background with racing-themed icons to keep the style consistent with the rest of the site. The layout is responsive, making sure the cards and tabs display clearly on all screen sizes.
+
 # Process
 # Content Pages
 The pages that describe this game's content and IP are split depending on the type of content. 
