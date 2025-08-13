@@ -3,6 +3,7 @@ The website's Navigation Menu is split into 3 sections on the left, center and r
 The center has all the primary navigation buttons to access all the pages. The 4 main buttons displayed are About (which links to Process), Content (which links to Characters), News & Updates, and the Leaderboard. These are condensed into a single dropdown called "Pages" on mobile devices to be space-efficient. About and Content are also dropdowns, which have their constituent pages as dropdown children. About has Process and About Us, and Content has (Our) Mascot, Characters, Items and Tracks.
 # Home
 # About Us
+The About Us page uses a simple setup which loads team data from a CSV and displays it in a tab layout. The AboutUsPage file fetches the CSV file data, then sorts each row into arrays for different teams, and passes them into a teamData map. This map is sent to TeamTabs, which creates a tab for each team and shows the matching TeamTab panel when selected. Each TeamTab displays a title and a grid of Person cards with names, roles, emails, and images. Tailwind styling, background images, and gradients give the page a consistent and polished look, with GSP shown by default.
 # Process
 # Content
 ## Mascot
