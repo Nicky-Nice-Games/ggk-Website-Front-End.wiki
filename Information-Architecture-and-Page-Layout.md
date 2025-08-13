@@ -1,14 +1,18 @@
 # Navigation
+The website's Navigation Menu is split into 3 sections on the left, center and right sides. The left side simply contains the Gizmo logo, which links to the Home page upon clicking. The right side will have a button that links to the login page if the user is not logged in. If they are logged in, however, this element is replaced by a dropdown button that displays the username and profile picture of the user. The dropdown has 2 options, one for viewing the player info page, and the other for logging out, which returns the user to the login page. 
+The center has all the primary navigation buttons to access all the pages. The 4 main buttons displayed are About (which links to Process), Content (which links to Characters), News & Updates, and the Leaderboard. These are condensed into a single dropdown called "Pages" on mobile devices to be space-efficient. About and Content are also dropdowns, which have their constituent pages as dropdown children. About has Process and About Us, and Content has (Our) Mascot, Characters, Items and Tracks.
 # Home
 # About Us
 # Process
 # Content
 ## Mascot
+The layout of the Mascot page is simple, with the left side having a small paragraph about Gizmo, and the right side having an image of Gizmo's ghost form. The image is above the paragraph on mobile devices.
 ## Characters
 The Characters page layout has a single carousel that contains an image of each of the 6 playable characters in the game. Clicking on one of the characters will open a dialog box that gives a brief description on the character. 
 ## Items
 The Items page layout includes the 4 different item types displayed in a row. Clicking on an item expands the item into a card that displays the different levels of the item as well as a description of what the item does.
 ## Tracks
+The Tracks page features a select screen which displays the tracks in a horizontal row, and the user can click a track to display a dialog with an overview of the track.
 # Leaderboard 
 The Leaderboard page is comprised of two major layouts. The first is a track selection screen that uses the same component as the Tracks subpage of Content, and looks the same as a result. However, instead of opening a dialog popup, clicking a track displays the leaderboard data for that track using the second layout. This is a large data table with a translucent white background behind a backdrop image of the track the user selected, making it clear which track the user is looking at the leaderboard for without having to read the title, which also reflects the chosen track. The data table itself is large and has easily readable text, including the racer's placing, profile picture, username, race time and score.
 # News and Updates
