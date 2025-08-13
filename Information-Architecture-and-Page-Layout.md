@@ -22,3 +22,4 @@ The News and Updates page has a layout is separated into 2 sections, the update 
 ## Stats
 ## Achievements
 # Login
+The Authentication page is built around a main AuthPage component that displays the game’s logo, title, and whichever form is currently active. It uses CurrentAuthForm to switch between the login form, signup form, and password reset page without leaving the screen. Each form, LoginForm, SignupForm, and PasswordResetPage, is styled using shadcn/ui components along with Tailwind CSS for consistent design. Login and signup actions use helper functions to communicate with the backend, save account details to local storage, and handle errors by showing messages and highlighting fields. A background image, gradient overlay, and clear form layouts give the page a polished and unified look.
