@@ -11,9 +11,11 @@ The Gizmo Go-Kartz website was created to communicate information about the game
   * The website should utilize responsive design. The website should preserve all of the above qualities regardless of the user’s screen size.
 
 # Tools Used
-**React**:
+**Vite**: For creating the initial starter and building the website.
 
-**Tailwind CSS**:
+**React**: The primary framework upon which all the code for pages and components is written.
+
+**Tailwind CSS**: A styling framework that allows for importing specialized UI components, and generally eases the styling process.
 
 **Components Libraries**:
 * Shadcn
