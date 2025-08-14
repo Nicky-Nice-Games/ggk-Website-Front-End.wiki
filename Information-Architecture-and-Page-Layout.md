@@ -2,9 +2,15 @@
 The website's Navigation Menu is split into 3 sections on the left, center and right sides. The left side simply contains the Gizmo logo, which links to the Home page upon clicking. The right side will have a button that links to the login page if the user is not logged in. If they are logged in, however, this element is replaced by a dropdown button that displays the username and profile picture of the user. The dropdown has 2 options, one for viewing the player info page, and the other for logging out, which returns the user to the login page. 
 The center has all the primary navigation buttons to access all the pages. The 4 main buttons displayed are About (which links to Process), Content (which links to Characters), News & Updates, and the Leaderboard. These are condensed into a single dropdown called "Pages" on mobile devices to be space-efficient. About and Content are also dropdowns, which have their constituent pages as dropdown children. About has Process and About Us, and Content has (Our) Mascot, Characters, Items and Tracks.
 # Home
+Three important goals for the home page were that it should provide a good first impression to the user (be visually appealing), give the user a sense of what the game is about and it's vibe, and allow them to easily navigate to and explore other pages on the website.
+
+We achieved the first point, by including a bunch of fun graphics and breaking up the text into clear distinct sections.  The sections, are made clear through having their own distinct backgrounds and have scrolling image carousels separating them.  These graphics not only improve readability but also make the page visually interesting.
+
 # About Us
 The About Us page uses a simple setup which loads team data from a CSV and displays it in a tab layout. The AboutUsPage file fetches the CSV file data, then sorts each row into arrays for different teams, and passes them into a teamData (Component) map. This map is sent to TeamTabs (Component), which creates a tab for each team and shows the matching TeamTab (Component) panel when selected. Each TeamTab displays a title and a grid of Person cards with names, roles, emails, and images. Tailwind styling, background images, and gradients give the page a consistent and polished look, with GSP shown by default.
 # Process
+One of the greatest challenges when creating the process page was figuring out how to handle a text heavy page with out forcing the user to do a lot of scrolling.  To achieve this we used carousels and tabs for some of our sections, and in mobile we turned the sections into an accordion layout similar to how a lot of wikis handle their content.
+
 # Content
 ## Mascot
 The layout of the Mascot page is simple, with the left side having a small paragraph about Gizmo, and the right side having an image of Gizmo's ghost form. The image is above the paragraph on mobile devices.
