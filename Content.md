@@ -11,12 +11,16 @@ This page focuses on answering questions such as:
 * What makes this game awesome and cool?  Why should people play it?
 * What are the top scores?
 
-The page coveys this information through a combination of text and images like any good website.
+The page coveys this information through a combination of text, images, and animated components to keep the page and it's content interesting and engaging.
 
 # About Us
 The Gizmo Go-Kartz "About Us" page lets visitors meet the different teams working on the project. The top of the page features a bold “Meet the Team!” banner emphasizing the game’s playful theme. Below it, lays a row of tabs that lets users switch between teams, such as Production, Level Design, QA, and more. Each tab shows cards for team members with their picture, name, position, and email address. The page uses a bright orange gradient background with racing-themed icons to keep the style consistent with the rest of the site. The layout is responsive, making sure the cards and tabs display clearly on all screen sizes.
 
 # Process
+This page is dedicated to the design and development process of the project.  The section is split into different sections: An overview and a brief introduction to each team, the design process for the characters, the design process for the tracks, and a section about the development of the game.
+
+The original outline for this page was a lot more content heavy than what we went with though.  Each section was supposed to include multiple images and paragraphs and provide an in depth look into the design process, but we decided against though as it would have made the page incredibly long and text heavy which would not be ideal for users or easy to navigate.  As a result, we chose to keep these sections brief and to just provide a short overview instead.  However, we linked the documentation for the entire game to that page so that if users wanted to get a more detailed inside-scoop of the project, they could easily access that.
+
 # Content Pages
 The pages that describe this game's content and IP are split depending on the type of content. 
 ## Mascot
