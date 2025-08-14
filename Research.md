@@ -39,3 +39,4 @@ Notes:
 * When you click on a patch note, it opens up into a new page that contains more information of what the update includes.  The image, date, and text from the card on the previous page are also included at the top of the full page version.
 * The text in the patch notes is also geared towards it's target audience of League of Legends players.  It's informal, fun, and aiming to hype players for the updates and fixes, while still being informative.
 
+# Tech Stack
